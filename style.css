@@ -1,0 +1,326 @@
+/* ================= GLOBAL STYLES ================= */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:linear-gradient(135deg,#020617,#0f172a,#020617);
+  color:#fff;
+  line-height:1.6;
+}
+
+a{text-decoration:none;color:inherit;}
+
+/* ================= HEADINGS ================= */
+h1,h2,h3{
+  background:linear-gradient(45deg,#22c55e,#06b6d4,#3b82f6);
+  -webkit-background-clip:text;
+  color:transparent;
+  text-align:center;
+}
+
+h2{
+  font-size:32px;
+  margin-bottom:15px;
+}
+
+/* ================= NAVBAR ================= */
+.navbar{
+  position:sticky;
+  top:0;
+  background:rgba(2,6,23,0.8);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(255,255,255,0.1);
+  z-index:1000;
+}
+
+.nav-container{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 5%;
+}
+
+.logo{
+  font-size:26px;
+  font-weight:bold;
+  background:linear-gradient(45deg,#22c55e,#06b6d4);
+  -webkit-background-clip:text;
+  color:transparent;
+}
+
+.nav-links{
+  display:flex;
+  gap:20px;
+  list-style:none;
+}
+
+.nav-links li a{
+  padding:8px 14px;
+  border-radius:20px;
+  transition:0.3s;
+}
+
+.nav-links li a:hover{
+  background:linear-gradient(45deg,#22c55e,#06b6d4);
+  color:#000;
+}
+
+/* SEARCH */
+.search-box input{
+  padding:8px;
+  border-radius:20px;
+  border:none;
+}
+
+.search-box button{
+  background:linear-gradient(45deg,#22c55e,#06b6d4);
+  border:none;
+  padding:8px 12px;
+  border-radius:50%;
+}
+
+/* ================= HERO ================= */
+.hero{
+  height:90vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+  text-align:center;
+  background:
+    linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.5)),
+    url("https://images.unsplash.com/photo-1558611848-73f7eb4001a1");
+  background-size:cover;
+  background-position:center;
+}
+
+.hero-small{
+  padding:60px 5%;
+  text-align:center;
+}
+
+/* ================= BUTTON ================= */
+.btn-primary{
+  padding:12px 30px;
+  background:linear-gradient(45deg,#22c55e,#06b6d4);
+  border:none;
+  border-radius:30px;
+  color:#000;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+.btn-primary:hover{
+  transform:scale(1.1);
+  box-shadow:0 0 20px #22c55e;
+}
+
+/* ================= STATS ================= */
+.stats{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  padding:40px;
+}
+
+.stat-card{
+  background:rgba(30,41,59,0.6);
+  padding:20px;
+  border-radius:10px;
+}
+
+/* ================= GRIDS ================= */
+.program-grid,
+.trainer-grid,
+.pricing-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+  padding:50px 5%;
+}
+
+.program-card,
+.trainer-card,
+.price-card{
+  background:rgba(30,41,59,0.6);
+  border:1px solid rgba(255,255,255,0.1);
+  padding:25px;
+  border-radius:15px;
+  text-align:center;
+  backdrop-filter:blur(10px);
+  transition:0.4s;
+}
+
+.program-card:hover,
+.trainer-card:hover,
+.price-card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 0 25px rgba(34,197,94,0.4);
+}
+
+.program-card h3,
+.trainer-card h3,
+.price-card h3{
+  color:#22c55e;
+}
+
+.trainer-card img{
+  width:100%;
+  border-radius:10px;
+}
+
+/* ================= TRANSFORM ================= */
+.transformations{
+  padding:50px 5%;
+  text-align:center;
+}
+
+.transform-grid{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  flex-wrap:wrap;
+}
+
+.transform-card{
+  background:#1e293b;
+  border-radius:12px;
+  overflow:hidden;
+  width:300px;
+}
+
+.transform-card img{
+  width:100%;
+  height:350px;
+  object-fit:cover;
+}
+
+/* ================= TESTIMONIAL ================= */
+.testimonial-card{
+  background:rgba(30,41,59,0.6);
+  padding:15px;
+  border-radius:10px;
+  margin:10px;
+  border-left:4px solid #22c55e;
+}
+
+/* ================= NEWSLETTER ================= */
+.newsletter{
+  text-align:center;
+  padding:50px;
+}
+
+/* ================= CONTACT ================= */
+.contact-info{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  padding:20px;
+}
+
+.info-card{
+  background:rgba(30,41,59,0.6);
+  padding:20px;
+  border-radius:12px;
+}
+
+/* ================= FORMS ================= */
+input,select,textarea{
+  padding:10px;
+  border-radius:8px;
+  border:none;
+  margin-top:5px;
+  background:#020617;
+  color:#fff;
+}
+
+button{
+  padding:10px;
+  border:none;
+  background:linear-gradient(45deg,#22c55e,#06b6d4);
+  border-radius:20px;
+}
+
+/* ================= WHY FITNESS PAGE ================= */
+.why-fitness{
+  padding:50px 5%;
+}
+
+.benefits-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:25px;
+  margin-top:30px;
+}
+
+.benefits-grid div{
+  background:rgba(30,41,59,0.6);
+  padding:20px;
+  border-radius:12px;
+  text-align:center;
+  backdrop-filter:blur(10px);
+  transition:0.3s;
+}
+
+.benefits-grid div:hover{
+  transform:translateY(-8px);
+  box-shadow:0 0 20px rgba(34,197,94,0.4);
+}
+
+.fitness-journey{
+  padding:50px 5%;
+  text-align:center;
+}
+
+.fitness-points{
+  list-style:none;
+}
+
+.fitness-points li{
+  margin:12px 0;
+  font-size:18px;
+}
+
+.daily-habits{
+  padding:50px 5%;
+  text-align:center;
+}
+
+.cta{
+  text-align:center;
+  padding:60px 5%;
+}
+
+/* ================= FOOTER ================= */
+footer{
+  text-align:center;
+  padding:20px;
+  background:#020617;
+}
+
+/* ================= BACK TO TOP ================= */
+#backToTop{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:linear-gradient(45deg,#22c55e,#06b6d4);
+  padding:12px;
+  border-radius:50%;
+  display:none;
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:768px){
+  .nav-links{display:none;}
+  .contact-info{flex-direction:column;}
+}
+
+/* ================= LIGHT MODE ================= */
+.light-mode{
+  background:#fff;
+  color:#000;
+}
